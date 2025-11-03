@@ -1,0 +1,12 @@
+stepdefinitions\Hooks.class
+utilities\ExtentManager.class
+runners\TestRunner.class
+stepdefinitions\AmazonSteps.class
+pages\Amazon_ProductPage.class
+pages\Amazon_HomePage.class
+pages\Amazon_CartPage.class
+utilities\CommonMethods.class
+utilities\DriverFactory.class
+pages\Amazon_ResultsPage.class
+pages\Amazon_LoginPage.class
+stepdefinitions\BaseSteps.class
